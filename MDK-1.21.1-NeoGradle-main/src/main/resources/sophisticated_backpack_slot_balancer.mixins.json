@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.Tropfen_33.sophisticated_backpack_slot_balancer.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryHandlerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

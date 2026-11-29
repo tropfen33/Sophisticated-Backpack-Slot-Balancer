@@ -1,0 +1,43 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "${mod_license}"
+issueTrackerURL = "https://github.com/tropfen33/Sophisticated-Backpack-Slot-Balancer/issues"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "Tropfen_33"
+description = '''Limits how many slots of a Sophisticated Backpack / Sophisticated Storage may hold the same item, globally or per item.'''
+logoFile = "sophisticated_backpack_slot_balancer_logo.png"
+
+[[mixins]]
+config = "sophisticated_backpack_slot_balancer.mixins.json"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[${neo_version},)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "sophisticatedcore"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.${mod_id}]]
+modId = "sophisticatedbackpacks"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "BOTH"
